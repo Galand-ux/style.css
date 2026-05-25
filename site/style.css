@@ -1,0 +1,38 @@
+/* Variaveis globais */
+:root {
+    --cor-fundo-escuro: #02d18;
+    --cor-fundo-media: #04192e;
+    --cor-fundo-car: #061e33;
+    --cor-fundo-nav: #0511626;
+    --cor-fundo-cabecalho: #030fle;
+    --cor-fundo-rodape: #010a12;
+
+    --cor-fundoo: #0d8fff;
+    --cor-fundo-hover: #3aaeff;
+    --cor-acento: #00d4ff;
+    --cor-texto: #cce4ff;
+    --cor-texto-fraco: #5f8caa;
+    --cor-braco: #ffffff;
+    --cor-erro: #ff6b6b;
+    --cor-sucesso: #4ade80;
+
+    --fonte-principal: 'Exo 2', sans-serif;
+    --fonte-principal: 'jetbrains mono', monospace;
+
+    --raio-borda: 12px;
+    --sombrta-card: 0 4px 30px rgba(0, 120,
+    255, 0, 8);
+    --sombra-brilho: 0 0px
+0
+    /* Corpo da pagina
+    */
+
+    body {
+        font-family: ver(--fonte-principal);
+        background-color: var(--cor-fundo-escuro);
+        color: var(--cor-texto);
+        line-height: 1.7;
+        -webrit-font-smoothing
+        antialiased;
+    }
+} 
